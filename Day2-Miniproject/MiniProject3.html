@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <!-- Mini Project 3: Discount Calculator (E-Commerce Website) -->
+
+    <h2>Discount Calculator (E-Commerce)</h2>
+    <div id="result"></div>
+    <script>
+
+       //  <!-- Mini Project 3: Discount Calculator  -->
+
+        let price = 1500;
+        let discount = 20;
+        let discountAmount = (price * discount) / 100;
+        let finalPrice = price - discountAmount;
+
+        function printOutput(message) {
+            console.log(message);
+            document.getElementById("result3").innerHTML += message + "<br>";
+        }
+
+        let report =
+            "----- Discount Report -----<br>" +
+            "Original Price: ₹" + price + "<br>" +
+            "Discount: " + discount + "%<br>" +
+            "Discount Amount: ₹" + discountAmount.toFixed(2) + "<br>" +
+            "Final Price: ₹" + finalPrice.toFixed(2) + "<br>" +
+            "---------------------------<br>";
+
+        alert(
+            "----- Discount Report -----\n" +
+            "Original Price: ₹" + price + "\n" +
+            "Discount: " + discount + "%\n" +
+            "Discount Amount: ₹" + discountAmount.toFixed(2) + "\n" +
+            "Final Price: ₹" + finalPrice.toFixed(2) + "\n" +
+            "---------------------------"
+        );
+        printOutput(report);
+
+        </script>
+
+
+    
+</body>
+</html>

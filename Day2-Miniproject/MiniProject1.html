@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+   
+    <!-- // Mini Project 5: Bill Splitter with Tip Calculator -->
+    <div id="result5"></div>
+
+    <!-- Mini Project 6: BMI Calculator -->
+    <div id="result6"></div>
+
+    <script>
+        // Mini Project:1 Voting Eligibility System
+
+        let citizen = "India";
+        let age = 20;
+
+        if (age >= 18 && citizen === "India") {
+            console.log("Eligible to Vote");
+            printOutput("Eligible to Vote" + "<br>");
+        } else {
+            console.log("Not Eligible to Vote");
+            printOutput("Not Eligible to Vote" + "<br>");
+        }
+
+
+        // Mini Project:2 Temperature Converter (Weather App)
+
+        let celsius = 30;
+
+        let fahrenheit = (celsius * 9 / 5) + 32;
+
+        console.log("Temperature in Celsius: " + celsius + "°C");
+        console.log("Temperature in Fahrenheit: " + fahrenheit + "°F");
+        printOutput("Temperature in Celsius: " + celsius + "°C" + "<br>");
+        printOutput("Temperature in Fahrenheit: " + fahrenheit + "°F" + "<br>");
+
+      
+        // Mini Project 4: Age Verification System (Signup Page)
+
+        let userAge = 17;
+        if (userAge >= 18) {
+            console.log("Access Granted");
+            printOutput("Access Granted" + "<br>");
+        } else {
+            console.log("Access Denied");
+            printOutput("Access Denied" + "<br>");
+        }
+
+
+        // Mini Project 5: Bill Splitter with Tip Calculator
+
+        let totalBill = 2000;
+        let numberOfPeople = 4;
+        let tipPercentage = 10;
+
+        let tipAmount = (totalBill * tipPercentage) / 100;
+        let totalWithTip = totalBill + tipAmount;
+        let perPersonShare = totalWithTip / numberOfPeople;
+
+        function printOutput(message) {
+            console.log(message);
+            document.getElementById("5").innerHTML += message + "<br>";
+        }
+
+        let report5 =
+            "----- Bill Splitter Report -----<br>" +
+            "Total Bill: ₹" + totalBill.toFixed(2) + "<br>" +
+            "Tip Percentage: " + tipPercentage + "%<br>" +
+            "Tip Amount: ₹" + tipAmount.toFixed(2) + "<br>" +
+            "Total with Tip: ₹" + totalWithTip.toFixed(2) + "<br>" +
+            "Number of People: " + numberOfPeople + "<br>" +
+            "Each Person Pays: ₹" + perPersonShare.toFixed(2) + "<br>" +
+            "--------------------------------<br>";
+
+        printOutput(report5);
+
+        // Mini Project 6: BMI Calculator
+
+        let weight = 60;
+        let height = 1.65;
+
+        let bmi = weight / (height * height);
+
+        let category;
+        if (bmi < 18.5) {
+            category = "Underweight";
+        } else if (bmi >= 18.5 && bmi <= 24.9) {
+            category = "Normal";
+        } else if (bmi >= 25 && bmi <= 29.9) {
+            category = "Overweight";
+        } else {
+            category = "Obese";
+        }
+
+        function printOutput(message) {
+            console.log(message);
+            document.getElementById("result6").innerHTML += message + "<br>";
+        }
+
+        let report6 =
+            "----- BMI Report -----<br>" +
+            "Weight: " + weight + " kg<br>" +
+            "Height: " + height + " m<br>" +
+            "BMI Value: " + bmi.toFixed(2) + "<br>" +
+            "Category: " + category + "<br>" +
+            "----------------------<br>";
+
+        printOutput(report6);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+
+</body>
+
+</html>
